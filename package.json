@@ -1,0 +1,10 @@
+{
+  "name": "life-in-the-uk-app",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["apps/web", "packages/engine"],
+  "scripts": {
+    "validate": "node scripts/validate-bank.mjs",
+    "build": "npm run build --workspace=apps/web"
+  }
+}

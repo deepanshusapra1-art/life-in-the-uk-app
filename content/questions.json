@@ -1,0 +1,2467 @@
+[
+  {
+    "chapter": 1,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook lists respect and tolerance, democracy, the rule of law and individual liberty among the fundamental values and principles of British life. These apply to everyone living in the UK.",
+    "handbookRef": "Ch 1",
+    "id": "q-001",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "Respect and tolerance for other people",
+      "Only people born in the UK have rights",
+      "The government may punish people for their beliefs",
+      "Laws apply only to people who agree with them"
+    ],
+    "question": "Which of the following is one of the fundamental values and principles of British life?",
+    "topic": "values-and-principles",
+    "type": "single"
+  },
+  {
+    "chapter": 1,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "True. The handbook says that living in the UK brings responsibilities, including respecting the law and respecting the rights of others.",
+    "handbookRef": "Ch 1",
+    "id": "q-002",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "Citizens and permanent residents in the UK are expected to respect the law and the rights of other people.",
+    "topic": "responsibilities-of-citizens",
+    "type": "true_false"
+  },
+  {
+    "chapter": 1,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook states that in the UK everyone has the freedom to practise their religion and to hold and express their opinions, as long as they do so within the law. There is no single religion that everyone must follow.",
+    "handbookRef": "Ch 1",
+    "id": "q-003",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "Everyone has the right to practise their religion freely and to express their views, within the law.",
+      "Only followers of one official religion may worship freely in the UK."
+    ],
+    "question": "Which statement is correct about freedom in the UK?",
+    "topic": "freedom-of-speech-and-religion",
+    "type": "choose_statement"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "Edinburgh is the capital of Scotland. Glasgow is Scotland's largest city, Cardiff is the capital of Wales, and Belfast is the capital of Northern Ireland.",
+    "handbookRef": "Ch 2",
+    "id": "q-004",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "Glasgow",
+      "Edinburgh",
+      "Cardiff",
+      "Belfast"
+    ],
+    "question": "What is the capital city of Scotland?",
+    "topic": "uk-countries-and-capitals",
+    "type": "single"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "The Union Jack combines the cross of St George (England), the cross of St Andrew (Scotland) and the cross of St Patrick (Ireland). Wales is not represented separately because it was part of the Kingdom of England when the flag was created.",
+    "handbookRef": "Ch 2",
+    "id": "q-005",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "St George, St Andrew and St Patrick",
+      "St George, St David and St Andrew",
+      "St Patrick, St David and St George",
+      "St Andrew, St David and St Patrick"
+    ],
+    "question": "The Union Jack combines the crosses of which three patron saints?",
+    "topic": "union-jack",
+    "type": "single"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      0,
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "The daffodil and the leek are both symbols of Wales. The rose is the symbol of England and the thistle is the symbol of Scotland.",
+    "handbookRef": "Ch 2",
+    "id": "q-006",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "The daffodil",
+      "The leek",
+      "The rose",
+      "The thistle"
+    ],
+    "question": "Which two are national symbols of Wales?",
+    "topic": "national-symbols",
+    "type": "choose_two"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "True. St George is the patron saint of England. St Andrew is the patron saint of Scotland, St David is the patron saint of Wales, and St Patrick is the patron saint of Northern Ireland.",
+    "handbookRef": "Ch 2",
+    "id": "q-007",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "St George is the patron saint of England.",
+    "topic": "patron-saints",
+    "type": "true_false"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "Hadrian's Wall was built in the north of England, on the orders of the Emperor Hadrian, to keep out the Picts and other peoples from the north and to mark the northern limit of Roman Britain.",
+    "handbookRef": "Ch 3",
+    "id": "q-008",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "To keep out the peoples to the north, including the Picts",
+      "To mark the border with France",
+      "To protect London from Viking raids",
+      "To divide England from Wales"
+    ],
+    "question": "Why did the Romans build Hadrian's Wall?",
+    "topic": "roman-britain",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "William, Duke of Normandy, defeated Harold, King of England, at the Battle of Hastings in 1066. William then became King William I of England, known as William the Conqueror.",
+    "handbookRef": "Ch 3",
+    "id": "q-009",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "Harold, King of England",
+      "William, Duke of Normandy",
+      "Edward the Confessor",
+      "Canute, King of Denmark"
+    ],
+    "question": "Who won the Battle of Hastings in 1066?",
+    "topic": "norman-conquest-1066",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "In 1215 King John was forced by his barons to agree to Magna Carta, which limited the power of the king and set out rights that the king could not take away. It is seen as an early step towards democracy and the rule of law.",
+    "handbookRef": "Ch 3",
+    "id": "q-010",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "To give the king unlimited power",
+      "To limit the power of the king and protect the rights of his subjects",
+      "To create the Parliament of Scotland",
+      "To make England a republic"
+    ],
+    "question": "What was the main purpose of Magna Carta in 1215?",
+    "topic": "magna-carta-1215",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "True. The handbook says the Black Death arrived in 1348 and killed about one third of the population of England, with a similar effect in Scotland and Wales.",
+    "handbookRef": "Ch 3",
+    "id": "q-011",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "The Black Death, which reached England in 1348, killed about one third of the population.",
+    "topic": "black-death",
+    "type": "true_false"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0,
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "The Wars of the Roses were fought between the House of Lancaster and the House of York, two branches of the royal family competing for the throne. The wars ended when Henry Tudor defeated Richard III at Bosworth in 1485.",
+    "handbookRef": "Ch 3",
+    "id": "q-012",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "Lancaster",
+      "York",
+      "Tudor",
+      "Stuart"
+    ],
+    "question": "Which two houses fought each other in the Wars of the Roses?",
+    "topic": "wars-of-the-roses",
+    "type": "choose_two"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "Magna Carta limited the power of King John. Among other things, it said the king could not raise new taxes without consulting his barons, and that no free man could be imprisoned without a lawful judgement.",
+    "handbookRef": "Ch 3",
+    "id": "q-013",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "Magna Carta in 1215 limited the power of the king.",
+      "Magna Carta in 1215 gave the king the right to raise taxes without consulting anyone."
+    ],
+    "question": "Which statement about Magna Carta is correct?",
+    "topic": "magna-carta-1215",
+    "type": "choose_statement"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0
+    ],
+    "difficulty": "hard",
+    "explanation": "After the Norman Conquest, William the Conqueror ordered a great survey of land, property and people in England, completed in 1086 and known as the Domesday Book. It was used to work out how much tax was owed.",
+    "handbookRef": "Ch 3",
+    "id": "q-014",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "A survey of land and property in England ordered by William the Conqueror",
+      "A book of laws written by King Alfred",
+      "A history of the Roman invasion of Britain",
+      "A list of the saints of England"
+    ],
+    "question": "What was the Domesday Book, completed in 1086?",
+    "topic": "norman-conquest-1066",
+    "type": "single"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      3
+    ],
+    "difficulty": "easy",
+    "explanation": "England has by far the largest population of the four countries of the UK, with most people living in the south east and in large cities such as London, Birmingham and Manchester.",
+    "handbookRef": "Ch 4",
+    "id": "q-015",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "Scotland",
+      "Wales",
+      "Northern Ireland",
+      "England"
+    ],
+    "question": "Which country of the UK has the largest population?",
+    "topic": "population",
+    "type": "single"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      2
+    ],
+    "difficulty": "easy",
+    "explanation": "English is the main language of the UK. Welsh is also an official language in Wales, and Gaelic is spoken in parts of Scotland, but English is the language used by the great majority of people across the UK.",
+    "handbookRef": "Ch 4",
+    "id": "q-016",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "Welsh",
+      "Gaelic",
+      "English",
+      "French"
+    ],
+    "question": "What is the main language spoken in the UK?",
+    "topic": "english-language",
+    "type": "single"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "True. According to the census figures given in the handbook, Christianity is the largest religion in the UK, although a large number of people also say they have no religion.",
+    "handbookRef": "Ch 4",
+    "id": "q-017",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "Christianity is the largest religion in the UK.",
+    "topic": "main-religions",
+    "type": "true_false"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      0,
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "In the census figures given in the handbook, Islam is the second largest religion in the UK after Christianity, followed by Hinduism. Buddhism and Judaism have smaller numbers of followers in the UK.",
+    "handbookRef": "Ch 4",
+    "id": "q-018",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "Islam",
+      "Hinduism",
+      "Buddhism",
+      "Judaism"
+    ],
+    "question": "After Christianity, which two are among the largest religions in the UK by number of followers?",
+    "topic": "main-religions",
+    "type": "choose_two"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook states that education in England is free and compulsory for children aged 5 to 16. Note: since the 2013 handbook, England has added a requirement to stay in education or training until age 18, but compulsory school education itself remains from age 5 to 16.",
+    "handbookRef": "Ch 4",
+    "id": "q-019",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "Education is free and compulsory for children aged 5 to 16.",
+      "Parents must pay school fees for all children aged 5 to 16."
+    ],
+    "question": "Which statement about education in England is correct according to the handbook?",
+    "topic": "education-system",
+    "type": "choose_statement"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "The UK is a parliamentary democracy and a constitutional monarchy. Parliament makes the laws, the monarch is head of state but does not make political decisions, and the government is formed by the party that can command a majority in the House of Commons.",
+    "handbookRef": "Ch 5",
+    "id": "q-020",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "A republic with an elected president as head of state",
+      "A parliamentary democracy with a constitutional monarch as head of state",
+      "A government ruled directly by the Prime Minister alone",
+      "A government in which laws are made only by judges"
+    ],
+    "question": "What kind of system of government does the UK have?",
+    "topic": "democracy",
+    "type": "single"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "Members of the House of Commons are elected by the public. Each MP represents a constituency, and the party that wins the most seats usually forms the government.",
+    "handbookRef": "Ch 5",
+    "id": "q-021",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "They are appointed by the monarch",
+      "They are elected by the public in a general election",
+      "They inherit their seats from their parents",
+      "They are chosen by the House of Lords"
+    ],
+    "question": "How are Members of Parliament (MPs) in the House of Commons chosen?",
+    "topic": "parliament-house-of-commons",
+    "type": "single"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "Members of the House of Lords are appointed, not elected. The House of Lords reviews and suggests changes to laws made by the House of Commons, but it cannot normally block laws passed by the Commons.",
+    "handbookRef": "Ch 5",
+    "id": "q-022",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "They are elected by the public every five years",
+      "They are appointed, not elected",
+      "They are chosen by local councils",
+      "They are selected by lottery"
+    ],
+    "question": "How are most members of the House of Lords chosen?",
+    "topic": "parliament-house-of-lords",
+    "type": "single"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The leader of the party that wins the most seats in the House of Commons is normally invited by the monarch to become Prime Minister and form a government. The Prime Minister lives and works at 10 Downing Street in London.",
+    "handbookRef": "Ch 5",
+    "id": "q-023",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "The leader of the party that wins the most seats in the House of Commons",
+      "The oldest Member of Parliament",
+      "The person chosen by the monarch alone",
+      "The leader of the House of Lords"
+    ],
+    "question": "Who normally becomes Prime Minister after a general election?",
+    "topic": "prime-minister",
+    "type": "single"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      2
+    ],
+    "difficulty": "easy",
+    "explanation": "The voting age for UK parliamentary general elections is 18. A person must also be registered to vote and be a British, Irish or qualifying Commonwealth citizen living in the UK.",
+    "handbookRef": "Ch 5",
+    "id": "q-024",
+    "lastReviewed": "2026-11-30",
+    "mock": 1,
+    "options": [
+      "16",
+      "17",
+      "18",
+      "21"
+    ],
+    "question": "At what age can a British citizen normally vote in a UK parliamentary general election?",
+    "topic": "voting-age-18",
+    "type": "single"
+  },
+  {
+    "chapter": 1,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook presents the rule of law as a fundamental British value: no one is above the law, and the law applies equally to everyone, including the government.",
+    "handbookRef": "Ch 1",
+    "id": "q-025",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "The government can change the law whenever it wishes, without following any process",
+      "Everyone, including the government and those in authority, must obey the law",
+      "Only citizens, and not visitors, have to obey the law",
+      "The law applies only to people who have lived in the UK for more than five years"
+    ],
+    "question": "What does the principle of the rule of law mean in the UK?",
+    "topic": "rule-of-law",
+    "type": "single"
+  },
+  {
+    "chapter": 1,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook describes jury service as a civic duty in which ordinary members of the public listen to the evidence in a trial and decide the verdict.",
+    "handbookRef": "Ch 1",
+    "id": "q-026",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "To decide what sentence the judge should give",
+      "To decide whether the defendant is guilty or not guilty, based on the evidence",
+      "To choose which lawyer will represent the defendant",
+      "To write the laws that apply to the case"
+    ],
+    "question": "What is the main role of a jury in a criminal trial in the UK?",
+    "topic": "jury-service",
+    "type": "single"
+  },
+  {
+    "chapter": 1,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook lists tolerance as a core value of British life, alongside respect for the law, democracy, freedom of speech and taking part in the community.",
+    "handbookRef": "Ch 1",
+    "id": "q-027",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "Tolerance — respecting other people's cultures, faiths and beliefs, even when they differ from your own — is one of the values the handbook says people in the UK are expected to share.",
+    "topic": "tolerance",
+    "type": "true_false"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "The handbook explains that the Union Jack was first created in 1606 by combining the flag of St George (England) with the flag of St Andrew (Scotland). The cross of St Patrick for Ireland was added in 1801.",
+    "handbookRef": "Ch 2",
+    "id": "q-028",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "By combining the crosses of St George of England and St Andrew of Scotland",
+      "By combining the flags of Wales and Northern Ireland",
+      "By adding the Welsh dragon to the English flag",
+      "By joining the flags of England, Scotland, Wales and Northern Ireland at the same time"
+    ],
+    "question": "How was the Union Jack originally formed?",
+    "topic": "flags",
+    "type": "single"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      0,
+      2
+    ],
+    "difficulty": "medium",
+    "explanation": "The handbook states that Ben Nevis is the highest mountain in the UK and Lough Neagh is the largest lake. The longest river is the River Severn, not the Thames, and Snowdon is the highest mountain in Wales, not the UK.",
+    "handbookRef": "Ch 2",
+    "id": "q-029",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "Ben Nevis in Scotland is the highest mountain in the UK",
+      "The River Thames is the longest river in the UK",
+      "Lough Neagh in Northern Ireland is the largest lake in the UK",
+      "Snowdon is the highest mountain in the UK"
+    ],
+    "question": "Which TWO of these statements about UK geography are correct?",
+    "topic": "uk-geography",
+    "type": "choose_two"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "The handbook states that the Channel Islands (Jersey and Guernsey) and the Isle of Man are Crown dependencies, not part of the UK, with their own elected governments and laws, while the UK government is responsible for their defence and international relations.",
+    "handbookRef": "Ch 2",
+    "id": "q-030",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "The Channel Islands and the Isle of Man are Crown dependencies: they are not part of the United Kingdom, but they have their own governments and laws.",
+    "topic": "channel-islands-crown-dependencies",
+    "type": "true_false"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook explains that power has been devolved to the Scottish Parliament, the Welsh Assembly (now called the Senedd) and the Northern Ireland Assembly, which make laws on matters such as health and education in their own nations. Note: the Welsh body was renamed the Senedd after the 2013 handbook was published.",
+    "handbookRef": "Ch 2",
+    "id": "q-031",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "The Scottish Parliament",
+      "The European Parliament",
+      "The House of Lords",
+      "The Privy Council"
+    ],
+    "question": "Which of these is a devolved administration in the UK?",
+    "topic": "devolved-administrations",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "The handbook explains that Henry VIII wanted his marriage to Catherine of Aragon annulled so he could marry Anne Boleyn. When the Pope refused, Henry broke with Rome, and the Act of Supremacy of 1534 made him head of the Church of England.",
+    "handbookRef": "Ch 3",
+    "id": "q-032",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "He wanted to end the monarchy and create a republic",
+      "The Pope would not agree to annul his marriage to Catherine of Aragon",
+      "He wanted Scotland and England to share one king",
+      "He had been exiled from England by Parliament"
+    ],
+    "question": "Why did Henry VIII break with the Roman Catholic Church?",
+    "topic": "tudors-henry-viii",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook states that in 1588, Philip II of Spain sent a large fleet, the Spanish Armada, to invade England, and it was defeated by the English navy under Elizabeth I.",
+    "handbookRef": "Ch 3",
+    "id": "q-033",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "England defeated the Spanish Armada sent by Philip II of Spain",
+      "Elizabeth I was crowned queen of Scotland",
+      "The English Parliament was abolished",
+      "Henry VIII founded the Church of England"
+    ],
+    "question": "What happened in 1588, during the reign of Elizabeth I?",
+    "topic": "tudors-elizabeth-i-spanish-armada",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "The handbook explains that in 1605 a group of Catholics, including Guy Fawkes, plotted to blow up the Houses of Parliament and kill James I, who had become king of England in 1603 as well as king of Scotland. The plot was discovered and the plotters were executed.",
+    "handbookRef": "Ch 3",
+    "id": "q-034",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "A plan by a group of Catholics, including Guy Fawkes, to blow up Parliament and kill James I",
+      "A plan by Parliament to remove Charles I from the throne",
+      "A Scottish uprising against Elizabeth I",
+      "A plot to steal the Crown Jewels from the Tower of London"
+    ],
+    "question": "What was the Gunpowder Plot of 1605?",
+    "topic": "stuarts",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "The handbook states that the Civil War began in 1642 between the Royalists, who supported Charles I, and the Parliamentarians. Parliament won, and Charles I was tried and executed in 1649.",
+    "handbookRef": "Ch 3",
+    "id": "q-035",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "The Civil War was fought between the supporters of King Charles I and the supporters of Parliament, and Charles I was executed in 1649",
+      "The Civil War was fought between England and France, and it ended with England becoming part of France"
+    ],
+    "question": "Which statement about the English Civil War is correct?",
+    "topic": "civil-war",
+    "type": "choose_statement"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook explains that after Charles I was executed, Britain became a republic called the Commonwealth, and Oliver Cromwell, who had led the Parliamentary army, became Lord Protector.",
+    "handbookRef": "Ch 3",
+    "id": "q-036",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "After the Civil War, Oliver Cromwell became Lord Protector and ruled Britain as a republic, known as the Commonwealth, without a king.",
+    "topic": "oliver-cromwell",
+    "type": "true_false"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "The handbook states that after Cromwell died in 1658, his son was unable to hold power, and in 1660 Parliament invited Charles II, the son of Charles I, to return from exile as king — an event known as the Restoration.",
+    "handbookRef": "Ch 3",
+    "id": "q-037",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "Charles II returned from exile and the monarchy was restored",
+      "Oliver Cromwell was crowned king",
+      "Parliament abolished the monarchy for ever",
+      "William of Orange landed in England"
+    ],
+    "question": "What happened at the Restoration in 1660?",
+    "topic": "restoration-1660",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0,
+      2
+    ],
+    "difficulty": "hard",
+    "explanation": "The handbook explains that in 1688 James II was replaced by William of Orange and Mary, and the Bill of Rights of 1689 set out limits on the monarch's power and confirmed Parliament's rights, including regular parliaments and free elections.",
+    "handbookRef": "Ch 3",
+    "id": "q-038",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "In 1688, William of Orange was invited to take the throne with his wife Mary",
+      "James II was restored to the throne in 1688",
+      "The Bill of Rights of 1689 limited the power of the monarch and confirmed the rights of Parliament",
+      "The Glorious Revolution abolished Parliament"
+    ],
+    "question": "Which TWO statements about the Glorious Revolution are correct?",
+    "topic": "glorious-revolution-1688",
+    "type": "choose_two"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook notes that queueing and waiting your turn, shaking hands when meeting people, and saying 'please' and 'thank you' are common customs in the UK.",
+    "handbookRef": "Ch 4",
+    "id": "q-039",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "Queueing patiently and waiting your turn",
+      "Pushing to the front of a queue if you are in a hurry",
+      "Ignoring people you pass in the street",
+      "Speaking loudly on a mobile phone in a quiet carriage"
+    ],
+    "question": "Which of these is a well-known part of everyday social custom in the UK?",
+    "topic": "customs-traditions",
+    "type": "single"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      0,
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook lists Diwali, celebrated by Hindus and Sikhs, and Eid al-Fitr, marking the end of the Muslim holy month of Ramadan, among the festivals celebrated in the UK. Thanksgiving and Bastille Day are not UK national holidays.",
+    "handbookRef": "Ch 4",
+    "id": "q-040",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "Diwali, the Hindu and Sikh festival of light",
+      "Eid al-Fitr, which marks the end of Ramadan for Muslims",
+      "Thanksgiving, a national holiday in the UK",
+      "Bastille Day, a national holiday in the UK"
+    ],
+    "question": "Which TWO of these festivals are described in the handbook as celebrated in the UK?",
+    "topic": "festivals",
+    "type": "choose_two"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook explains that modern football developed in England in the 19th century, that the FA Cup is the oldest football competition, and that England, Scotland, Wales and Northern Ireland have separate national teams.",
+    "handbookRef": "Ch 4",
+    "id": "q-041",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "Football in its modern form developed in England, and England, Scotland, Wales and Northern Ireland each have their own national team",
+      "Football was invented in the USA and brought to the UK in the 1900s",
+      "There is only one national football team for the whole of the UK",
+      "The FA Cup is a competition for rugby teams"
+    ],
+    "question": "Which statement about football in the UK is correct?",
+    "topic": "sport-football",
+    "type": "single"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "The handbook states that cricket originated in England and that the Ashes is the long-running Test cricket series between England and Australia. Rugby developed in England, and both sports are played across the UK.",
+    "handbookRef": "Ch 4",
+    "id": "q-042",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "Cricket originated in England, and the Ashes is a famous Test series played between England and Australia",
+      "Rugby was invented in Australia, and cricket is played only in Scotland"
+    ],
+    "question": "Which statement about cricket and rugby in the UK is correct?",
+    "topic": "sport-cricket-rugby",
+    "type": "choose_statement"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook highlights William Shakespeare as one of Britain's most famous writers, noting plays such as Hamlet, Macbeth and A Midsummer Night's Dream. The Sherlock Holmes stories were written by Arthur Conan Doyle, the Harry Potter books by J.K. Rowling, and Paradise Lost by John Milton.",
+    "handbookRef": "Ch 4",
+    "id": "q-043",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "William Shakespeare, whose plays include Hamlet, Macbeth and A Midsummer Night's Dream",
+      "Charles Dickens, who wrote the Sherlock Holmes stories",
+      "Jane Austen, who wrote the Harry Potter books",
+      "Geoffrey Chaucer, who wrote Paradise Lost"
+    ],
+    "question": "Which of these writers is most closely associated with the handbook's account of British literature and theatre?",
+    "topic": "the-arts",
+    "type": "single"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook explains that the UK is a constitutional monarchy: the monarch is head of state, opens Parliament each year, formally appoints the Prime Minister and gives Royal Assent to laws, but does not take part in day-to-day politics or make laws alone.",
+    "handbookRef": "Ch 5",
+    "id": "q-044",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "To act as head of state with a mainly ceremonial role, opening Parliament and appointing the Prime Minister",
+      "To make all laws without Parliament",
+      "To choose the members of the Cabinet directly",
+      "To decide the outcome of general elections"
+    ],
+    "question": "What is the monarch's main role in the UK system of government?",
+    "topic": "monarch-role",
+    "type": "single"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "The handbook explains that the Cabinet is made up of the Prime Minister and the most senior ministers, who meet regularly to discuss and decide government policy. Cabinet members are bound by collective responsibility to support decisions once made.",
+    "handbookRef": "Ch 5",
+    "id": "q-045",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "A group of senior government ministers, chaired by the Prime Minister, who decide government policy",
+      "A committee of judges who make laws",
+      "The monarch's personal advisers, who are not members of Parliament",
+      "A group of civil servants who run general elections"
+    ],
+    "question": "What is the Cabinet?",
+    "topic": "cabinet",
+    "type": "single"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook states that the civil service is a politically neutral body that supports the government of the day, implements its policies and gives impartial advice to ministers.",
+    "handbookRef": "Ch 5",
+    "id": "q-046",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "The civil service is politically neutral: civil servants carry out government policy and advise ministers, but they do not take a political party position.",
+    "topic": "civil-service",
+    "type": "true_false"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook describes the main political parties in the UK, including the Conservative Party, the Labour Party and the Liberal Democrats, and notes parties such as the Scottish National Party, Plaid Cymru and parties in Northern Ireland.",
+    "handbookRef": "Ch 5",
+    "id": "q-047",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "The Conservative Party, the Labour Party and the Liberal Democrats are among the main UK-wide political parties, and other parties such as the Scottish National Party are important in their own nations",
+      "The UK has only one legal political party, and all MPs must belong to it"
+    ],
+    "question": "Which statement about political parties in the UK is correct?",
+    "topic": "political-parties",
+    "type": "choose_statement"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook explains that MPs are elected by voters in a constituency to sit in the House of Commons, where they debate and vote on laws and represent the interests of the people who elected them. There are 650 MPs in the House of Commons.",
+    "handbookRef": "Ch 5",
+    "id": "q-048",
+    "lastReviewed": "2026-11-30",
+    "mock": 2,
+    "options": [
+      "Represents the people of one constituency in the House of Commons, debates laws and raises their concerns",
+      "Represents the monarch in the House of Lords",
+      "Runs the civil service in their local area",
+      "Is appointed by the Prime Minister and cannot be voted out"
+    ],
+    "question": "What does a Member of Parliament (MP) do?",
+    "topic": "members-of-parliament",
+    "type": "single"
+  },
+  {
+    "chapter": 1,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook presents equality as a core UK value: people should be treated fairly and without discrimination. UK equality law protects people from discrimination on grounds including race, sex, religion or belief, disability, age and sexual orientation.",
+    "handbookRef": "Ch 1",
+    "id": "q-049",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "Everyone should be treated fairly and not discriminated against because of their race, sex, religion, disability, age or sexual orientation",
+      "Only British citizens are entitled to be treated fairly",
+      "People should be treated differently according to their background",
+      "Equality applies only in the workplace"
+    ],
+    "question": "What does the principle of equality mean in the UK?",
+    "topic": "equality",
+    "type": "single"
+  },
+  {
+    "chapter": 1,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "True. The handbook describes the citizenship ceremony as the occasion when new citizens swear or affirm an oath of allegiance and make a pledge to respect the rights, freedoms and laws of the UK.",
+    "handbookRef": "Ch 1",
+    "id": "q-050",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "At a citizenship ceremony, new citizens make a pledge of allegiance and promise to respect the rights, freedoms and laws of the UK.",
+    "topic": "citizenship-ceremony",
+    "type": "true_false"
+  },
+  {
+    "chapter": 1,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook pairs rights with responsibilities: freedoms such as freedom of speech and religion go together with duties such as obeying the law, paying taxes and respecting other people.",
+    "handbookRef": "Ch 1",
+    "id": "q-051",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "People in the UK have rights, such as freedom of speech and freedom of religion, and responsibilities, such as obeying the law and paying taxes",
+      "People in the UK have rights, but they have no responsibilities to society or to the law"
+    ],
+    "question": "Which statement is correct about rights and responsibilities in the UK?",
+    "topic": "rights-and-responsibilities",
+    "type": "choose_statement"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      2
+    ],
+    "difficulty": "medium",
+    "explanation": "The handbook, based on the 2011 Census, gives the UK population as about 63 million. The population has grown since 2011, so this is the handbook figure, not a current estimate.",
+    "handbookRef": "Ch 2",
+    "id": "q-052",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "About 43 million",
+      "About 53 million",
+      "About 63 million",
+      "About 73 million"
+    ],
+    "question": "According to the 2011 Census described in the handbook, what was the population of the UK?",
+    "topic": "uk-population",
+    "type": "single"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook notes that the UK is ethnically diverse and that London is the most ethnically diverse city, with people from many different backgrounds living there.",
+    "handbookRef": "Ch 2",
+    "id": "q-053",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "London",
+      "Edinburgh",
+      "Cardiff",
+      "Belfast"
+    ],
+    "question": "Which city in the UK is the most ethnically diverse?",
+    "topic": "ethnic-diversity",
+    "type": "single"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      0,
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "Welsh has official status in Wales and Scottish Gaelic has official status in Scotland. Scots and Cornish are recognised minority languages, but they do not have the same official status as Welsh and Scottish Gaelic.",
+    "handbookRef": "Ch 2",
+    "id": "q-054",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "Welsh",
+      "Scottish Gaelic",
+      "Scots",
+      "Cornish"
+    ],
+    "question": "Besides English, which TWO languages have official status in parts of the UK?",
+    "topic": "languages",
+    "type": "choose_two"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "True. The handbook states that the currency of the UK is the pound sterling, and that the UK has not adopted the euro.",
+    "handbookRef": "Ch 2",
+    "id": "q-055",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "The currency of the UK is the pound sterling (£).",
+    "topic": "currency-pound-sterling",
+    "type": "true_false"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "The Act of Union of 1707 united the parliaments of England and Scotland and created the Kingdom of Great Britain. In 1603 the two crowns were united under one monarch, but the parliaments remained separate until 1707.",
+    "handbookRef": "Ch 3",
+    "id": "q-056",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "1603",
+      "1707",
+      "1801",
+      "1922"
+    ],
+    "question": "In which year did England and Scotland unite under the Act of Union to form Great Britain?",
+    "topic": "act-of-union-1707",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "The handbook describes the Industrial Revolution as beginning in Britain in the 18th century, with new machines and factories first transforming the textile industry, especially cotton spinning and weaving.",
+    "handbookRef": "Ch 3",
+    "id": "q-057",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "Coal mining",
+      "Textiles",
+      "Steel making",
+      "Shipbuilding"
+    ],
+    "question": "The Industrial Revolution began in Britain in the 18th century. In which industry did the major changes first take place?",
+    "topic": "industrial-revolution",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "Queen Victoria came to the throne in 1837 and reigned until her death in 1901. The Victorian era is named after her long reign.",
+    "handbookRef": "Ch 3",
+    "id": "q-058",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "1801",
+      "1837",
+      "1851",
+      "1901"
+    ],
+    "question": "In which year did Queen Victoria come to the throne, beginning the Victorian era?",
+    "topic": "victorian-era",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "True. The handbook records that slavery was abolished throughout the British Empire by the Slavery Abolition Act of 1833, which came into force in 1834.",
+    "handbookRef": "Ch 3",
+    "id": "q-059",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "The Slavery Abolition Act was passed in 1833 to abolish slavery throughout the British Empire.",
+    "topic": "abolition-of-slavery-1833",
+    "type": "true_false"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0,
+      1
+    ],
+    "difficulty": "hard",
+    "explanation": "The 19th-century Reform Acts, beginning in 1832, extended the vote to more men and redistributed parliamentary seats, removing MPs from rotten boroughs with very few voters. Women did not get the vote on the same terms as men until 1928, and the voting age was lowered to 18 in 1969.",
+    "handbookRef": "Ch 3",
+    "id": "q-060",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "More men were given the right to vote",
+      "Seats in Parliament were redistributed and so-called rotten boroughs lost their MPs",
+      "Women were given the vote on the same terms as men",
+      "The voting age was lowered to 18"
+    ],
+    "question": "Which TWO changes were brought about by the Reform Acts of the 19th century?",
+    "topic": "reform-acts",
+    "type": "choose_two"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "Florence Nightingale became famous for her work caring for wounded soldiers during the Crimean War in the 1850s, where she improved hygiene and conditions in military hospitals.",
+    "handbookRef": "Ch 3",
+    "id": "q-061",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "The Crimean War",
+      "The Boer War",
+      "The First World War",
+      "The Napoleonic Wars"
+    ],
+    "question": "Florence Nightingale is best known for her nursing work during which war?",
+    "topic": "florence-nightingale",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "The handbook describes the British Empire at its height as the largest empire in history, covering about a quarter of the world's land area and including about a quarter of the world's population.",
+    "handbookRef": "Ch 3",
+    "id": "q-062",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "At its height, the British Empire covered about a quarter of the world's land and included about a quarter of the world's population",
+      "The British Empire never extended beyond Europe"
+    ],
+    "question": "Which statement is correct about the British Empire at its height?",
+    "topic": "british-empire",
+    "type": "choose_statement"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      2
+    ],
+    "difficulty": "easy",
+    "explanation": "The NHS was founded in 1948, after the Second World War, to provide healthcare free at the point of use for everyone in the UK.",
+    "handbookRef": "Ch 4",
+    "id": "q-063",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "1918",
+      "1938",
+      "1948",
+      "1958"
+    ],
+    "question": "In which year was the National Health Service (NHS) founded?",
+    "topic": "nhs-founded-1948",
+    "type": "single"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook explains that the NHS provides most healthcare in the UK, funded mainly through taxation, and that treatment is generally free at the point of use for people who are ordinarily resident in the UK.",
+    "handbookRef": "Ch 4",
+    "id": "q-064",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "The National Health Service (NHS)",
+      "Private health insurance companies",
+      "Local councils",
+      "Charities"
+    ],
+    "question": "Which organisation provides most healthcare in the UK?",
+    "topic": "health",
+    "type": "single"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      0,
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "The handbook states that education is compulsory for children from age 5 to 16 and that state schools are free. Note: the handbook fact is 5 to 16; since 2013, young people in England must stay in education or training until age 18, although compulsory school age itself remains as described in the handbook.",
+    "handbookRef": "Ch 4",
+    "id": "q-065",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "Children must receive education from the age of 5 to 16",
+      "State schools are free for children to attend",
+      "Parents must pay fees for their children to attend a state school",
+      "Children may leave school at the age of 14"
+    ],
+    "question": "Which TWO statements are true about schools in the UK, according to the handbook?",
+    "topic": "schools",
+    "type": "choose_two"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "False. The handbook explains that students in higher education usually pay tuition fees, although they can apply for student loans and other financial help to cover fees and living costs.",
+    "handbookRef": "Ch 4",
+    "id": "q-066",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "Higher education at a university in the UK is free for all students.",
+    "topic": "further-and-higher-education",
+    "type": "true_false"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "The handbook states that 3- and 4-year-old children are entitled to free early education, given as 15 hours a week. Note: childcare entitlements and schemes have expanded and changed since the 2013 handbook, so this is the handbook figure.",
+    "handbookRef": "Ch 4",
+    "id": "q-067",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "Children aged 3 and 4 are entitled to free early education, which the handbook gives as 15 hours a week",
+      "The government provides no help at all with childcare or early education"
+    ],
+    "question": "Which statement is correct about childcare and early education in the UK?",
+    "topic": "childcare",
+    "type": "choose_statement"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook presents the rule of law as a fundamental principle: no one is above the law, and everyone, including the government, must obey it.",
+    "handbookRef": "Ch 5",
+    "id": "q-068",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "Everyone, including the government, must obey the law",
+      "Only ordinary citizens must obey the law",
+      "The government can ignore the law when it chooses",
+      "Laws apply only in England"
+    ],
+    "question": "What does the rule of law mean in the UK?",
+    "topic": "law-and-the-legal-system",
+    "type": "single"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "The handbook explains that most criminal cases start in the Magistrates' Court, but the most serious criminal cases are tried in the Crown Court, before a judge and jury.",
+    "handbookRef": "Ch 5",
+    "id": "q-069",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "The Magistrates' Court",
+      "The Crown Court",
+      "The County Court",
+      "The Family Court"
+    ],
+    "question": "Which court in England and Wales deals with the most serious criminal cases?",
+    "topic": "magistrates-court-and-crown-court",
+    "type": "single"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "In an emergency, you should call 999 to contact the police, fire service or ambulance. 101 is for non-emergency police contact and 111 is for non-emergency medical advice.",
+    "handbookRef": "Ch 5",
+    "id": "q-070",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "101",
+      "999",
+      "111",
+      "118"
+    ],
+    "question": "Which number should you call in the UK in an emergency to contact the police?",
+    "topic": "police",
+    "type": "single"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "The handbook describes legal aid as help with the cost of legal advice and representation for people who cannot afford it and who meet the eligibility conditions for their case.",
+    "handbookRef": "Ch 5",
+    "id": "q-071",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "Help with legal costs for people who cannot afford a solicitor and who meet certain conditions",
+      "A loan that everyone must repay in full, whatever their income",
+      "Free legal help that is available to everyone, with no conditions",
+      "A fine paid by people who break the law"
+    ],
+    "question": "What is legal aid?",
+    "topic": "legal-aid",
+    "type": "single"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      2
+    ],
+    "difficulty": "medium",
+    "explanation": "In England and Wales, a jury in a Crown Court trial has 12 people, who decide whether the defendant is guilty or not guilty. Note: in Scotland a jury in a criminal trial has 15 people, so this figure is for England and Wales as asked.",
+    "handbookRef": "Ch 5",
+    "id": "q-072",
+    "lastReviewed": "2026-11-30",
+    "mock": 3,
+    "options": [
+      "6",
+      "9",
+      "12",
+      "15"
+    ],
+    "question": "How many people are on a jury in a Crown Court trial in England and Wales?",
+    "topic": "jury",
+    "type": "single"
+  },
+  {
+    "chapter": 1,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook describes British values as including democracy, the rule of law, individual liberty, and mutual respect and tolerance of those with different faiths and beliefs. Respecting the law and other people's rights is an everyday example of those values.",
+    "handbookRef": "Ch 1",
+    "id": "q-073",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "Respecting the law and the rights of other people",
+      "Ignoring laws you disagree with",
+      "Refusing to let other people express their views",
+      "Treating people unfairly because of their religion"
+    ],
+    "question": "Which of the following is an example of putting British values into practice in everyday life?",
+    "topic": "british-values-everyday-life",
+    "type": "single"
+  },
+  {
+    "chapter": 1,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "True. The handbook stresses respect for others, tolerance of different faiths and beliefs, and treating people fairly regardless of their background.",
+    "handbookRef": "Ch 1",
+    "id": "q-074",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "In the UK, people are expected to respect other people, even if they have different beliefs or come from a different background.",
+    "topic": "respecting-others",
+    "type": "true_false"
+  },
+  {
+    "chapter": 1,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "Volunteering means giving your time freely, without pay, to help charities, community groups and other good causes. It is a well-established part of community life in the UK.",
+    "handbookRef": "Ch 1",
+    "id": "q-075",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "Volunteers are paid a salary for the work they do",
+      "Many people volunteer their time to help charities and their local community"
+    ],
+    "question": "Which statement about volunteering in the UK is correct?",
+    "topic": "volunteering",
+    "type": "choose_statement"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "Cardiff is the capital of Wales. The other capitals in the UK are London (England), Edinburgh (Scotland) and Belfast (Northern Ireland).",
+    "handbookRef": "Ch 2",
+    "id": "q-076",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "Belfast",
+      "Cardiff",
+      "Edinburgh",
+      "London"
+    ],
+    "question": "What is the capital city of Wales?",
+    "topic": "uk-nations-capitals",
+    "type": "single"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "The monarch is the head of state, with a mainly ceremonial role. Parliament makes the laws, and the monarch gives Royal Assent to them. The monarch does not make laws, decide court cases or run local councils.",
+    "handbookRef": "Ch 2",
+    "id": "q-077",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "To make all laws without Parliament",
+      "To act as head of state and give Royal Assent to laws passed by Parliament",
+      "To decide the outcome of court cases",
+      "To run local councils"
+    ],
+    "question": "What is the role of the monarch in the UK?",
+    "topic": "the-crown",
+    "type": "single"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "The Commonwealth is a voluntary association of independent countries, most of which were once part of the British Empire. Its members work together on shared interests, and it is not ruled by the UK Parliament.",
+    "handbookRef": "Ch 2",
+    "id": "q-078",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "An association of independent countries, most of which were once part of the British Empire",
+      "A group of countries all ruled directly by the UK Parliament",
+      "A military alliance led by the UK",
+      "A trading organisation made up only of European countries"
+    ],
+    "question": "Which of the following best describes the Commonwealth?",
+    "topic": "the-commonwealth",
+    "type": "single"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "True, as a handbook-era fact. The 2013 handbook describes the UK as a member of the European Union. This has since changed: the UK left the European Union on 31 January 2020 and is no longer a member.",
+    "handbookRef": "Ch 2",
+    "id": "q-079",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "At the time the 2013 handbook was written, the UK was a member of the European Union.",
+    "topic": "uk-and-europe",
+    "type": "true_false"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "The First World War lasted from 1914 to 1918. Britain declared war in August 1914 after Germany invaded Belgium.",
+    "handbookRef": "Ch 3",
+    "id": "q-080",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "1904-1908",
+      "1914-1918",
+      "1924-1928",
+      "1934-1938"
+    ],
+    "question": "In which years did the First World War take place?",
+    "topic": "first-world-war",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      2
+    ],
+    "difficulty": "easy",
+    "explanation": "The Second World War lasted from 1939 to 1945. Britain declared war on Germany in September 1939 after Germany invaded Poland.",
+    "handbookRef": "Ch 3",
+    "id": "q-081",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "1919-1923",
+      "1929-1933",
+      "1939-1945",
+      "1949-1953"
+    ],
+    "question": "In which years did the Second World War take place?",
+    "topic": "second-world-war",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      2
+    ],
+    "difficulty": "easy",
+    "explanation": "Winston Churchill was Prime Minister from 1940 to 1945, for most of the Second World War. He led the wartime coalition government and is remembered for his speeches rallying the British people.",
+    "handbookRef": "Ch 3",
+    "id": "q-082",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "Clement Attlee",
+      "Neville Chamberlain",
+      "Winston Churchill",
+      "Anthony Eden"
+    ],
+    "question": "Who was Prime Minister of the UK for most of the Second World War?",
+    "topic": "winston-churchill",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0,
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "After the war, the Labour government led by Clement Attlee created the NHS in 1948 and expanded the welfare state. Britain did not join the European Economic Community until 1973, and women first gained the vote in 1918, not 1945.",
+    "handbookRef": "Ch 3",
+    "id": "q-083",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "The National Health Service was created in 1948",
+      "The welfare state was expanded to provide support from 'cradle to grave'",
+      "Britain joined the European Economic Community in 1945",
+      "Women were first given the vote in 1945"
+    ],
+    "question": "Which TWO of the following happened in Britain after the Second World War?",
+    "topic": "post-war-britain",
+    "type": "choose_two"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      2
+    ],
+    "difficulty": "easy",
+    "explanation": "The NHS was founded in 1948. It provides healthcare that is free at the point of use and is funded mainly through taxation, as part of the post-war welfare state.",
+    "handbookRef": "Ch 3",
+    "id": "q-084",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "1928",
+      "1938",
+      "1948",
+      "1958"
+    ],
+    "question": "When was the National Health Service (NHS) founded?",
+    "topic": "nhs-and-welfare-state",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "In 1918, the vote was given to women over the age of 30 who met a property qualification. It was not until 1928 that women were given the vote on the same terms as men, at the age of 21.",
+    "handbookRef": "Ch 3",
+    "id": "q-085",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "Women were given the vote on exactly the same terms as men in 1918",
+      "Women over 30 who met a property qualification were given the vote in 1918, and women gained the vote on the same terms as men in 1928"
+    ],
+    "question": "Which statement about women's suffrage in the UK is correct?",
+    "topic": "womens-suffrage",
+    "type": "choose_statement"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "True. Fighting in the First World War ended with the Armistice on 11 November 1918, which is why 11 November is now remembered as Armistice Day or Remembrance Day.",
+    "handbookRef": "Ch 3",
+    "id": "q-086",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "The First World War ended with an armistice on 11 November 1918.",
+    "topic": "first-world-war",
+    "type": "true_false"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "Workers and employers pay National Insurance contributions. These help to pay for state pensions, some benefits and the NHS. Income Tax, which is usually deducted from pay through PAYE, also helps to fund public services.",
+    "handbookRef": "Ch 4",
+    "id": "q-087",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "State pensions, some benefits and the NHS",
+      "Only the building of new roads",
+      "Only the armed forces",
+      "Private health insurance for workers"
+    ],
+    "question": "What is National Insurance mainly used to help pay for?",
+    "topic": "national-insurance-and-tax",
+    "type": "single"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      0,
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "Trade unions represent their members and negotiate with employers over pay and conditions, and the National Minimum Wage sets the lowest hourly rate an employer can legally pay. Workers do pay Income Tax, and employers cannot legally pay below the minimum wage even if a worker agrees to it.",
+    "handbookRef": "Ch 4",
+    "id": "q-088",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "Trade unions represent workers and negotiate pay and working conditions with employers",
+      "Employers must pay workers at least the National Minimum Wage",
+      "Workers in the UK do not pay Income Tax",
+      "Employers can legally pay workers less than the National Minimum Wage if the worker agrees"
+    ],
+    "question": "Which TWO of the following are true about work and employment in the UK?",
+    "topic": "work-and-employment",
+    "type": "choose_two"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "The MOT is an annual test for cars over three years old to check that they are safe and roadworthy. To drive on UK roads you also need a full driving licence and insurance, and the usual speed limit in built-up areas is 30 mph unless signs say otherwise.",
+    "handbookRef": "Ch 4",
+    "id": "q-089",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "A test to get a driving licence",
+      "An annual test to check that a car over three years old is roadworthy",
+      "A test of a driver's eyesight only",
+      "A test that is only needed when a car is sold"
+    ],
+    "question": "What is the MOT test in the UK?",
+    "topic": "driving",
+    "type": "single"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "Council housing is housing provided by local councils, usually rented by tenants at a lower cost than renting privately. Many people in the UK also buy their own home with a mortgage or rent from a private landlord or a housing association.",
+    "handbookRef": "Ch 4",
+    "id": "q-090",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "Housing provided by local councils, usually rented at a lower cost",
+      "Housing that can only be bought and never rented",
+      "Hotels for tourists",
+      "Housing owned by employers for managers only"
+    ],
+    "question": "What is council housing in the UK?",
+    "topic": "housing",
+    "type": "single"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "Sport is an important part of leisure in the UK, with football, cricket, rugby and tennis among the most popular sports. Many people also spend leisure time gardening, walking, and meeting friends in pubs and other social places.",
+    "handbookRef": "Ch 4",
+    "id": "q-091",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "Sport plays little part in British leisure time",
+      "Football, cricket, rugby and tennis are popular sports, and many people also enjoy gardening, walking and visiting pubs"
+    ],
+    "question": "Which statement about leisure in the UK is correct?",
+    "topic": "leisure",
+    "type": "choose_statement"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      2
+    ],
+    "difficulty": "medium",
+    "explanation": "The handbook states that a general election had to be held at least every five years. In a general election, voters choose Members of Parliament (MPs) to sit in the House of Commons.",
+    "handbookRef": "Ch 5",
+    "id": "q-092",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "Every 3 years",
+      "Every 4 years",
+      "Every 5 years",
+      "Every 7 years"
+    ],
+    "question": "At the time the 2013 handbook was written, how often did a general election have to be held in the UK?",
+    "topic": "general-elections",
+    "type": "single"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      2
+    ],
+    "difficulty": "medium",
+    "explanation": "As a handbook-era fact, elections to the European Parliament were held every five years, and the UK elected Members of the European Parliament (MEPs). This has since changed: after the UK left the European Union on 31 January 2020, the UK no longer elects MEPs.",
+    "handbookRef": "Ch 5",
+    "id": "q-093",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "Every 2 years",
+      "Every 3 years",
+      "Every 5 years",
+      "Every 10 years"
+    ],
+    "question": "At the time the 2013 handbook was written, how often were elections to the European Parliament held?",
+    "topic": "european-parliament-elections",
+    "type": "single"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      0,
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "The Scottish Parliament and the Northern Ireland Assembly are devolved legislatures that can make laws on devolved matters such as health and education. The Welsh Assembly, now called the Senedd, is also a devolved legislature. The UK Parliament is the parliament for the whole UK, not a devolved body.",
+    "handbookRef": "Ch 5",
+    "id": "q-094",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "The Scottish Parliament",
+      "The Northern Ireland Assembly",
+      "The UK Parliament",
+      "The European Parliament"
+    ],
+    "question": "Which TWO of the following are devolved legislatures in the UK?",
+    "topic": "devolved-parliaments-and-assemblies",
+    "type": "choose_two"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "True. Local government, through local councils, is responsible for many local services, including schools, housing, planning, and collecting rubbish and recycling.",
+    "handbookRef": "Ch 5",
+    "id": "q-095",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "Local councils in the UK are responsible for local services such as schools, housing and rubbish collection.",
+    "topic": "local-government",
+    "type": "true_false"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "In a local election, voters choose local councillors to serve on their local council. Members of Parliament are chosen in a general election, and judges are not elected in this way.",
+    "handbookRef": "Ch 5",
+    "id": "q-096",
+    "lastReviewed": "2026-11-30",
+    "mock": 4,
+    "options": [
+      "Members of Parliament",
+      "Local councillors",
+      "Members of the European Parliament",
+      "Judges"
+    ],
+    "question": "In a local election, what do voters choose?",
+    "topic": "local-elections",
+    "type": "single"
+  },
+  {
+    "chapter": 1,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook lists democracy, the rule of law, individual liberty and mutual respect and tolerance among the fundamental values and principles of British life, which apply to everyone living in the UK.",
+    "handbookRef": "Ch 1",
+    "id": "q-097",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "People should only respect those who share their own beliefs",
+      "Democracy and the rule of law",
+      "Laws apply only to people who agree with them",
+      "The government may punish people for their religion"
+    ],
+    "question": "Which of the following is a shared value of life in the UK?",
+    "topic": "shared-values",
+    "type": "single"
+  },
+  {
+    "chapter": 1,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "True. The handbook states that everyone in the UK has the right to freedom of religion and belief, including the right to have no religion.",
+    "handbookRef": "Ch 1",
+    "id": "q-098",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "In the UK, people are free to follow any religion, or to follow no religion.",
+    "topic": "british-identity",
+    "type": "true_false"
+  },
+  {
+    "chapter": 1,
+    "correct": [
+      0,
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "The handbook encourages people to play an active part in their community, for example by volunteering and by joining local groups. It also notes that citizens should respect others and take responsibility for their own actions.",
+    "handbookRef": "Ch 1",
+    "id": "q-099",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "Volunteering with a local charity",
+      "Joining a community group or residents' association",
+      "Refusing to take part in any local activities",
+      "Expecting other people to solve all local problems"
+    ],
+    "question": "Which two of the following are examples of taking part in community life in the UK?",
+    "topic": "community-participation",
+    "type": "choose_two"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      2
+    ],
+    "difficulty": "easy",
+    "explanation": "Big Ben is the Great Bell in the Elizabeth Tower at the Houses of Parliament in Westminster, London. The tower is often wrongly called Big Ben itself.",
+    "handbookRef": "Ch 2",
+    "id": "q-100",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "The name of the clock tower at the Houses of Parliament",
+      "A palace in central London",
+      "The Great Bell in the Elizabeth Tower at the Houses of Parliament",
+      "The oldest bridge over the River Thames"
+    ],
+    "question": "What is Big Ben?",
+    "topic": "famous-landmarks",
+    "type": "single"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "The Crown Jewels are kept at the Tower of London. The Tower was begun by William the Conqueror after 1066 and has served as a fortress, palace and prison.",
+    "handbookRef": "Ch 2",
+    "id": "q-101",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "Buckingham Palace",
+      "The Tower of London",
+      "Windsor Castle",
+      "Edinburgh Castle"
+    ],
+    "question": "Where are the Crown Jewels kept?",
+    "topic": "famous-landmarks",
+    "type": "single"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "Ben Nevis in Scotland is the highest mountain in the UK. The longest river in the UK is the River Severn, Snowdon is the highest mountain in Wales, and Lough Neagh, the largest lake in the UK, is in Northern Ireland.",
+    "handbookRef": "Ch 2",
+    "id": "q-102",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "Ben Nevis, in Scotland, is the highest mountain in the UK",
+      "The River Thames is the longest river in the UK"
+    ],
+    "question": "Which statement about UK geography is correct?",
+    "topic": "uk-geography",
+    "type": "choose_statement"
+  },
+  {
+    "chapter": 2,
+    "correct": [
+      1
+    ],
+    "difficulty": "medium",
+    "explanation": "The Giant's Causeway is in County Antrim, Northern Ireland. It is made up of about 40,000 basalt columns formed by volcanic activity and is a UNESCO World Heritage Site.",
+    "handbookRef": "Ch 2",
+    "id": "q-103",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "On the coast of Cornwall, England",
+      "In County Antrim, Northern Ireland",
+      "In the Scottish Highlands",
+      "On the coast of Wales"
+    ],
+    "question": "Where is the Giant's Causeway?",
+    "topic": "famous-landmarks",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "The Empire Windrush arrived at Tilbury in 1948 carrying migrants from the Caribbean. After the Second World War, the UK also encouraged immigration from other Commonwealth countries to help rebuild the country and fill labour shortages.",
+    "handbookRef": "Ch 3",
+    "id": "q-104",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "The Caribbean",
+      "South Asia",
+      "Eastern Europe",
+      "West Africa"
+    ],
+    "question": "In 1948, the ship Empire Windrush arrived in the UK carrying migrants mainly from where?",
+    "topic": "post-war-immigration",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "After referendums in 1997, the Scottish Parliament and the National Assembly for Wales opened in 1999, giving Scotland and Wales power over many of their own affairs. Note: the National Assembly for Wales is now called the Senedd, or the Welsh Parliament — a name change since the 2013 handbook.",
+    "handbookRef": "Ch 3",
+    "id": "q-105",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "The Scottish Parliament and the National Assembly for Wales",
+      "The English Parliament and the Scottish Parliament",
+      "The National Assembly for Wales and the Northern Ireland Parliament",
+      "The Scottish Parliament and the Parliament of Great Britain"
+    ],
+    "question": "Following referendums in 1997, which two bodies opened in 1999?",
+    "topic": "devolution-1997-99",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "True. The Good Friday Agreement, also called the Belfast Agreement, was signed in 1998 and set up a power-sharing Northern Ireland Assembly and Executive, with representatives from both communities.",
+    "handbookRef": "Ch 3",
+    "id": "q-106",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "The Good Friday Agreement of 1998 led to a power-sharing government in Northern Ireland.",
+    "topic": "good-friday-agreement-1998",
+    "type": "true_false"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      2
+    ],
+    "difficulty": "easy",
+    "explanation": "Isaac Newton set out his laws of motion and his theory of universal gravitation in his book Principia, published in 1687.",
+    "handbookRef": "Ch 3",
+    "id": "q-107",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "Writing the theory of evolution by natural selection",
+      "Discovering penicillin",
+      "His laws of motion and the theory of gravity",
+      "Inventing the World Wide Web"
+    ],
+    "question": "Isaac Newton is best known for which of the following?",
+    "topic": "notable-scientists",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "Darwin's On the Origin of Species (1859) set out the theory of evolution by natural selection — that species change over time as those best suited to their environment survive and reproduce.",
+    "handbookRef": "Ch 3",
+    "id": "q-108",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "The theory of gravity",
+      "The theory of evolution by natural selection",
+      "The germ theory of disease",
+      "The theory of relativity"
+    ],
+    "question": "Charles Darwin published On the Origin of Species in 1859. What theory did it set out?",
+    "topic": "notable-scientists",
+    "type": "single"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      1,
+      3
+    ],
+    "difficulty": "medium",
+    "explanation": "Alexander Fleming discovered penicillin in 1928, and Tim Berners-Lee invented the World Wide Web in 1989 while working at CERN. The telephone is associated with Alexander Graham Bell, and the steam engine was developed by engineers such as James Watt, not Darwin.",
+    "handbookRef": "Ch 3",
+    "id": "q-109",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "Alexander Graham Bell discovered penicillin",
+      "Alexander Fleming discovered penicillin",
+      "Charles Darwin invented the steam engine",
+      "Tim Berners-Lee invented the World Wide Web"
+    ],
+    "question": "Which two of the following statements about British inventors and scientists are correct?",
+    "topic": "notable-inventors-scientists",
+    "type": "choose_two"
+  },
+  {
+    "chapter": 3,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "The UK joined the European Economic Community (the forerunner of the European Union) in 1973. The Channel Tunnel opened in 1994, Margaret Thatcher became Prime Minister in 1979, and the Scottish Parliament opened in 1999.",
+    "handbookRef": "Ch 3",
+    "id": "q-110",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "The UK joined the European Economic Community in 1973",
+      "The Channel Tunnel opened in 1960"
+    ],
+    "question": "Which statement about modern British history is correct?",
+    "topic": "modern-history",
+    "type": "choose_statement"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "The Beatles came from Liverpool. The group — John Lennon, Paul McCartney, George Harrison and Ringo Starr — became world-famous in the 1960s.",
+    "handbookRef": "Ch 4",
+    "id": "q-111",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "London",
+      "Liverpool",
+      "Manchester",
+      "Glasgow"
+    ],
+    "question": "The Beatles, one of the most famous British bands of the 1960s, came from which city?",
+    "topic": "music",
+    "type": "single"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "Charles Dickens wrote Oliver Twist, Great Expectations and A Christmas Carol. William Shakespeare, who wrote plays such as Hamlet and Macbeth, was born in Stratford-upon-Avon and is also associated with the theatre in London.",
+    "handbookRef": "Ch 4",
+    "id": "q-112",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "William Shakespeare",
+      "Charles Dickens",
+      "Jane Austen",
+      "Robert Burns"
+    ],
+    "question": "Which author wrote Oliver Twist, Great Expectations and A Christmas Carol?",
+    "topic": "literature",
+    "type": "single"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "True. London hosted the Olympic Games in 1908, 1948 and 2012, making it the first city to host the modern Olympic Games three times.",
+    "handbookRef": "Ch 4",
+    "id": "q-113",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "London hosted the Olympic Games in 2012, the third time the city had hosted them after 1908 and 1948.",
+    "topic": "sport",
+    "type": "true_false"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      0,
+      2
+    ],
+    "difficulty": "medium",
+    "explanation": "Wimbledon, first held in 1877, is the oldest tennis tournament in the world and is played on grass at the All England Club. The FA Cup, first played in the 1871-72 season, is the oldest football cup competition in the world, and its final is played at Wembley in London.",
+    "handbookRef": "Ch 4",
+    "id": "q-114",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "Wimbledon is the oldest tennis tournament in the world",
+      "The FA Cup final is played in Scotland",
+      "The FA Cup is the oldest football cup competition in the world",
+      "Wimbledon is played on clay courts"
+    ],
+    "question": "Which two of the following statements about British sport are correct?",
+    "topic": "sport",
+    "type": "choose_two"
+  },
+  {
+    "chapter": 4,
+    "correct": [
+      0
+    ],
+    "difficulty": "medium",
+    "explanation": "The BBC was founded in 1922 as a public service broadcaster, funded mainly by the television licence fee rather than by advertising in the UK. The Church of England is the established church in England, while the Church of Scotland is the national church in Scotland, and regular weekly worship is practised by only a minority of people in the UK.",
+    "handbookRef": "Ch 4",
+    "id": "q-115",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "The BBC was founded in 1922 and is a public service broadcaster funded mainly by the licence fee",
+      "The BBC is a commercial channel funded by advertising in the UK"
+    ],
+    "question": "Which statement about the media and religion in modern Britain is correct?",
+    "topic": "media-and-religion",
+    "type": "choose_statement"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      2
+    ],
+    "difficulty": "easy",
+    "explanation": "According to the handbook, you must answer at least 18 of the 24 questions correctly to pass the Life in the UK test, which lasts 45 minutes. The handbook-era fee was £50 — note this fee may have changed since 2013, so check the current official fee before booking.",
+    "handbookRef": "Ch 5",
+    "id": "q-116",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "12",
+      "15",
+      "18",
+      "21"
+    ],
+    "question": "According to the handbook, the Life in the UK test has 24 questions and lasts 45 minutes. How many questions must you answer correctly to pass?",
+    "topic": "life-in-the-uk-test",
+    "type": "single"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "British citizens aged 18 or over who are registered to vote can vote in UK parliamentary general elections and can also stand for election. Citizens must still obey the law and pay the tax they owe.",
+    "handbookRef": "Ch 5",
+    "id": "q-117",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "To vote in UK parliamentary general elections",
+      "To vote in every other country's elections",
+      "To avoid paying any tax",
+      "To ignore the law if they disagree with it"
+    ],
+    "question": "Which of the following is a right of a British citizen aged 18 or over who is registered to vote?",
+    "topic": "rights-of-citizens",
+    "type": "single"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      0
+    ],
+    "difficulty": "easy",
+    "explanation": "True. The monarch is the head of state. The handbook (2013) referred to Queen Elizabeth II; the monarch is now King Charles III, who succeeded her in September 2022. The monarch opens Parliament and gives Royal Assent to laws, but Parliament makes the laws.",
+    "handbookRef": "Ch 5",
+    "id": "q-118",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "True",
+      "False"
+    ],
+    "question": "The monarch is the head of state of the UK.",
+    "topic": "monarch-and-parliament",
+    "type": "true_false"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      1
+    ],
+    "difficulty": "easy",
+    "explanation": "You have the right to complain to the organisation that provided a public service, and you can also get free advice about your rights and how to complain from Citizens Advice. If a complaint is not resolved, there may be an ombudsman or a court route, depending on the service.",
+    "handbookRef": "Ch 5",
+    "id": "q-119",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "Ignore the problem and hope it goes away",
+      "Complain to the organisation that provided the service",
+      "Pay the organisation extra money to fix it",
+      "Complain only to your friends and neighbours"
+    ],
+    "question": "If you are unhappy with a public service, what is a suitable first step?",
+    "topic": "making-a-complaint",
+    "type": "single"
+  },
+  {
+    "chapter": 5,
+    "correct": [
+      3
+    ],
+    "difficulty": "easy",
+    "explanation": "Parliament — the House of Commons and the House of Lords — makes and changes the law and scrutinises and holds the government to account. MPs in the House of Commons are elected by voters in general elections.",
+    "handbookRef": "Ch 5",
+    "id": "q-120",
+    "lastReviewed": "2026-11-30",
+    "mock": 5,
+    "options": [
+      "To appoint judges for all court cases",
+      "To make decisions for local councils only",
+      "To run the BBC",
+      "To make and change laws and hold the government to account"
+    ],
+    "question": "What is the main role of Parliament in the UK?",
+    "topic": "role-of-parliament",
+    "type": "single"
+  }
+]
