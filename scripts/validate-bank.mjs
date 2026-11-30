@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Validates content/questions.json. Exits non-zero (failing the build) if:
 // - duplicate question id, duplicate question text, overlap between mocks,
-// - any mock has != 24 questions, any mock is missing a chapter.
+// - any mock has != 24 questions, any mock is missing a chapter,
+// - any mock repeats a topic (max 1 question per topic per mock).
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
@@ -37,6 +38,11 @@ for (const [mock, qs] of [...byMock.entries()].sort((a, b) => a[0] - b[0])) {
   if (qs.length !== 24) errors.push(`Mock ${mock} has ${qs.length} questions, expected 24`);
   const chapters = new Set(qs.map((q) => q.chapter));
   for (let c = 1; c <= 5; c++) if (!chapters.has(c)) errors.push(`Mock ${mock} is missing chapter ${c}`);
+  const topics = new Map();
+  for (const q of qs) {
+    if (topics.has(q.topic)) errors.push(`Mock ${mock} repeats topic "${q.topic}" (ids ${topics.get(q.topic)} and ${q.id})`);
+    topics.set(q.topic, q.id);
+  }
 }
 if (bank.length !== 120) errors.push(`Bank has ${bank.length} questions, expected 120 (5 mocks x 24)`);
 if (errors.length) {

@@ -250,18 +250,18 @@
     "correct": [
       0
     ],
-    "difficulty": "easy",
-    "explanation": "Magna Carta limited the power of King John. Among other things, it said the king could not raise new taxes without consulting his barons, and that no free man could be imprisoned without a lawful judgement.",
+    "difficulty": "medium",
+    "explanation": "The Vikings came from Scandinavia. They first raided the monastery at Lindisfarne in 793, and later settled in parts of northern and eastern England, including York (Jorvik), in the area known as the Danelaw.",
     "handbookRef": "Ch 3",
     "id": "q-013",
     "lastReviewed": "2026-11-30",
     "mock": 1,
     "options": [
-      "Magna Carta in 1215 limited the power of the king.",
-      "Magna Carta in 1215 gave the king the right to raise taxes without consulting anyone."
+      "The Vikings, from Scandinavia, first raided Lindisfarne in 793 and later settled in parts of northern and eastern England, including York.",
+      "The Vikings were invited to Britain by the Romans to help build Hadrian's Wall."
     ],
-    "question": "Which statement about Magna Carta is correct?",
-    "topic": "magna-carta-1215",
+    "question": "Which statement about the Vikings in Britain is correct?",
+    "topic": "vikings",
     "type": "choose_statement"
   },
   {
@@ -269,20 +269,20 @@
     "correct": [
       0
     ],
-    "difficulty": "hard",
-    "explanation": "After the Norman Conquest, William the Conqueror ordered a great survey of land, property and people in England, completed in 1086 and known as the Domesday Book. It was used to work out how much tax was owed.",
+    "difficulty": "medium",
+    "explanation": "Robert the Bruce, King of Scotland, defeated the English army at the Battle of Bannockburn in 1314.",
     "handbookRef": "Ch 3",
     "id": "q-014",
     "lastReviewed": "2026-11-30",
     "mock": 1,
     "options": [
-      "A survey of land and property in England ordered by William the Conqueror",
-      "A book of laws written by King Alfred",
-      "A history of the Roman invasion of Britain",
-      "A list of the saints of England"
+      "Robert the Bruce, King of Scotland",
+      "Edward I of England",
+      "Henry VIII",
+      "William the Conqueror"
     ],
-    "question": "What was the Domesday Book, completed in 1086?",
-    "topic": "norman-conquest-1066",
+    "question": "Who won the Battle of Bannockburn in 1314?",
+    "topic": "battle-of-bannockburn-1314",
     "type": "single"
   },
   {
@@ -352,20 +352,20 @@
       0,
       1
     ],
-    "difficulty": "medium",
-    "explanation": "In the census figures given in the handbook, Islam is the second largest religion in the UK after Christianity, followed by Hinduism. Buddhism and Judaism have smaller numbers of followers in the UK.",
+    "difficulty": "easy",
+    "explanation": "The currency of the UK is the pound sterling (£). Banknotes are issued by the Bank of England, and also by banks in Scotland and Northern Ireland. The UK does not use the euro.",
     "handbookRef": "Ch 4",
     "id": "q-018",
     "lastReviewed": "2026-11-30",
     "mock": 1,
     "options": [
-      "Islam",
-      "Hinduism",
-      "Buddhism",
-      "Judaism"
+      "The currency of the UK is the pound sterling (£).",
+      "Banknotes are issued by the Bank of England and by banks in Scotland and Northern Ireland.",
+      "The UK uses the euro as its official currency.",
+      "All banknotes used in the UK are issued only by the Bank of England."
     ],
-    "question": "After Christianity, which two are among the largest religions in the UK by number of followers?",
-    "topic": "main-religions",
+    "question": "Which TWO statements about money in the UK are correct?",
+    "topic": "money-and-currency",
     "type": "choose_two"
   },
   {
@@ -1749,8 +1749,8 @@
     "correct": [
       0
     ],
-    "difficulty": "easy",
-    "explanation": "True. Fighting in the First World War ended with the Armistice on 11 November 1918, which is why 11 November is now remembered as Armistice Day or Remembrance Day.",
+    "difficulty": "medium",
+    "explanation": "True. The Battle of Britain took place in 1940, when the Royal Air Force defended the UK against attacks by the German Luftwaffe.",
     "handbookRef": "Ch 3",
     "id": "q-086",
     "lastReviewed": "2026-11-30",
@@ -1759,8 +1759,8 @@
       "True",
       "False"
     ],
-    "question": "The First World War ended with an armistice on 11 November 1918.",
-    "topic": "first-world-war",
+    "question": "The Battle of Britain took place in 1940, when the Royal Air Force defended the UK against the German Luftwaffe.",
+    "topic": "battle-of-britain-1940",
     "type": "true_false"
   },
   {
@@ -2057,22 +2057,22 @@
   {
     "chapter": 2,
     "correct": [
-      1
+      0
     ],
     "difficulty": "easy",
-    "explanation": "The Crown Jewels are kept at the Tower of London. The Tower was begun by William the Conqueror after 1066 and has served as a fortress, palace and prison.",
+    "explanation": "Ben Nevis, in Scotland, is the highest mountain in the UK, at 1,345 metres above sea level.",
     "handbookRef": "Ch 2",
     "id": "q-101",
     "lastReviewed": "2026-11-30",
     "mock": 5,
     "options": [
-      "Buckingham Palace",
-      "The Tower of London",
-      "Windsor Castle",
-      "Edinburgh Castle"
+      "Ben Nevis",
+      "Snowdon",
+      "Scafell Pike",
+      "Slieve Donard"
     ],
-    "question": "Where are the Crown Jewels kept?",
-    "topic": "famous-landmarks",
+    "question": "What is the highest mountain in the UK?",
+    "topic": "highest-mountain-ben-nevis",
     "type": "single"
   },
   {
@@ -2097,22 +2097,22 @@
   {
     "chapter": 2,
     "correct": [
-      1
+      0
     ],
-    "difficulty": "medium",
-    "explanation": "The Giant's Causeway is in County Antrim, Northern Ireland. It is made up of about 40,000 basalt columns formed by volcanic activity and is a UNESCO World Heritage Site.",
+    "difficulty": "easy",
+    "explanation": "The River Severn is the longest river in the UK, at about 220 miles (354 km) long.",
     "handbookRef": "Ch 2",
     "id": "q-103",
     "lastReviewed": "2026-11-30",
     "mock": 5,
     "options": [
-      "On the coast of Cornwall, England",
-      "In County Antrim, Northern Ireland",
-      "In the Scottish Highlands",
-      "On the coast of Wales"
+      "River Severn",
+      "River Thames",
+      "River Clyde",
+      "River Trent"
     ],
-    "question": "Where is the Giant's Causeway?",
-    "topic": "famous-landmarks",
+    "question": "What is the longest river in the UK?",
+    "topic": "longest-river-severn",
     "type": "single"
   },
   {
@@ -2200,22 +2200,22 @@
   {
     "chapter": 3,
     "correct": [
-      1
+      0
     ],
-    "difficulty": "easy",
-    "explanation": "Darwin's On the Origin of Species (1859) set out the theory of evolution by natural selection — that species change over time as those best suited to their environment survive and reproduce.",
+    "difficulty": "medium",
+    "explanation": "James Watt, a Scottish inventor, is best known for improving the steam engine, which helped power the Industrial Revolution.",
     "handbookRef": "Ch 3",
     "id": "q-108",
     "lastReviewed": "2026-11-30",
     "mock": 5,
     "options": [
-      "The theory of gravity",
-      "The theory of evolution by natural selection",
-      "The germ theory of disease",
-      "The theory of relativity"
+      "Improving the steam engine",
+      "Inventing the telephone",
+      "Discovering penicillin",
+      "Writing On the Origin of Species"
     ],
-    "question": "Charles Darwin published On the Origin of Species in 1859. What theory did it set out?",
-    "topic": "notable-scientists",
+    "question": "James Watt is best known for which of the following?",
+    "topic": "james-watt-steam-engine",
     "type": "single"
   },
   {
@@ -2324,22 +2324,22 @@
     "chapter": 4,
     "correct": [
       0,
-      2
+      1
     ],
-    "difficulty": "medium",
-    "explanation": "Wimbledon, first held in 1877, is the oldest tennis tournament in the world and is played on grass at the All England Club. The FA Cup, first played in the 1871-72 season, is the oldest football cup competition in the world, and its final is played at Wembley in London.",
+    "difficulty": "easy",
+    "explanation": "In the UK, vehicles drive on the left. The national speed limit on motorways is 70 mph unless signs say otherwise, and in built-up areas it is usually 30 mph.",
     "handbookRef": "Ch 4",
     "id": "q-114",
     "lastReviewed": "2026-11-30",
     "mock": 5,
     "options": [
-      "Wimbledon is the oldest tennis tournament in the world",
-      "The FA Cup final is played in Scotland",
-      "The FA Cup is the oldest football cup competition in the world",
-      "Wimbledon is played on clay courts"
+      "Vehicles drive on the left-hand side of the road.",
+      "The speed limit on motorways is 70 mph, unless signs say otherwise.",
+      "Vehicles drive on the right-hand side of the road.",
+      "The speed limit in built-up areas is usually 60 mph."
     ],
-    "question": "Which two of the following statements about British sport are correct?",
-    "topic": "sport",
+    "question": "Which TWO statements about driving in the UK are correct?",
+    "topic": "driving-rules",
     "type": "choose_two"
   },
   {
